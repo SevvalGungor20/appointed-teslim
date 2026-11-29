@@ -13,3 +13,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Taslağı referans site ve ödev gereksinimleriyle karşılaştırarak eksik ekranları belirle.
 - **İşlem** — Öğrencinin hazırladığı tek sayfalık taslak incelendi. Menü bağlantıları izlendi ve sayfa listesi çıkarıldı.
 - **Sonuç** — Hesap ve yardım ekranları plana eklendi. Menü ve yazı tipi farklılıkları nedeniyle öğrenci, görsel düzenlemelerde Appointed sitesini esas aldı.
+
+## Ürün fotoğraflarının yerine çizim
+
+- **İstem** — Katalogdaki ürün fotoğrafları için ödev kurallarına uygun alternatifler hazırla.
+- **İşlem** — Ürünlere özgü SVG çizimleri üretildi. İlk sürümde görsel klasörünün tamamını silen [üretim betiği](scripts/generate-catalog.ts) düzeltildi.
+- **Sonuç** — Temizleme işlemi eski SVG çıktılarıyla sınırlandı. Çizimlerin toplu incelemesinde bir kutunun gölgesinde gri bir blok tespit edildi.
