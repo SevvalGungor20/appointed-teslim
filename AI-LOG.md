@@ -19,3 +19,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Katalogdaki ürün fotoğrafları için ödev kurallarına uygun alternatifler hazırla.
 - **İşlem** — Ürünlere özgü SVG çizimleri üretildi. İlk sürümde görsel klasörünün tamamını silen [üretim betiği](scripts/generate-catalog.ts) düzeltildi.
 - **Sonuç** — Temizleme işlemi eski SVG çıktılarıyla sınırlandı. Çizimlerin toplu incelemesinde bir kutunun gölgesinde gri bir blok tespit edildi.
+
+## Testten geçen yanlış ürün bilgisi
+
+- **İstem** — Katalog için ürün bilgilerini ve açıklamalarını hazırla.
+- **İşlem** — Claude Code’un büyük boy olarak tanımladığı The Workbook kaynakla karşılaştırıldı. Ürünün kompakt olduğu doğrulandı ve açıklama düzeltildi.
+- **Sonuç** — Veri biçimini denetleyen otomatik testler yanlış boyut bilgisini yakalamadı. Hata, ürün açıklamasının elle karşılaştırılmasıyla bulundu.
