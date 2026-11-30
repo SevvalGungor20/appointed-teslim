@@ -25,3 +25,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Katalog için ürün bilgilerini ve açıklamalarını hazırla.
 - **İşlem** — Claude Code’un büyük boy olarak tanımladığı The Workbook kaynakla karşılaştırıldı. Ürünün kompakt olduğu doğrulandı ve açıklama düzeltildi.
 - **Sonuç** — Veri biçimini denetleyen otomatik testler yanlış boyut bilgisini yakalamadı. Hata, ürün açıklamasının elle karşılaştırılmasıyla bulundu.
+
+## “pen” aramasında önce planlayıcı çıkması
+
+- **İstem** — Katalog aramasının sonuç sırasını kontrol et.
+- **İşlem** — “pen” sorgusunda, açıklamasında bu sözcük geçen bir planlayıcı kalemlerden önce listelendi. Sıralamada ürün başlığına öncelik verildi.
+- **Sonuç** — [API testine](api/api.test.ts) başlık eşleşmelerinin yalnızca açıklamada eşleşen ürünlerden önce geldiğini denetleyen bir kontrol eklendi.
