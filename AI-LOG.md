@@ -31,3 +31,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Katalog aramasının sonuç sırasını kontrol et.
 - **İşlem** — “pen” sorgusunda, açıklamasında bu sözcük geçen bir planlayıcı kalemlerden önce listelendi. Sıralamada ürün başlığına öncelik verildi.
 - **Sonuç** — [API testine](api/api.test.ts) başlık eşleşmelerinin yalnızca açıklamada eşleşen ürünlerden önce geldiğini denetleyen bir kontrol eklendi.
+
+## Firebase’i yerelde çalıştırmak
+
+- **İstem** — Üyelik işlemlerini yerel verilerle denemek için Firebase emülatörünü çalıştır.
+- **İşlem** — Java geçici klasöre erişemediği için emülatör başlatılamadı. [Başlatma betiğinde](scripts/emulators.ts) proje içindeki bir klasör geçici dizin olarak tanımlandı.
+- **Sonuç** — Emülatörde kayıt, giriş ve çıkış denendi. Gerçek Firebase projesini, üyelik ayarlarını ve veritabanını öğrenci konsolda kurdu.
