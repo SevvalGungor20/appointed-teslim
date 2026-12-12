@@ -43,3 +43,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Ürün kartlarını farklı genişliklerde kontrol et.
 - **İşlem** — Dar sütunlarda renk seçeneklerinin komşu karta taştığı görüldü. [Ürün kartının](app/components/molecules/ProductCard.vue) renk alanı, kartın kendi genişliğine göre düzenlendi.
 - **Sonuç** — Dar kartlarda renk seçeneklerinin yan ürüne taşması giderildi.
+
+## The Notebook sayfasındaki seçenekler
+
+- **İstem** — Öğrenci referans ekran görüntüsünü paylaşarak “bak interios kısmı var burda bu nedir” diye sordu. Karşılaştırmanın ardından “Evet, benzet” talimatını verdi.
+- **İşlem** — Altı yerleşim farkı belirlendi. Galeri ve seçeneklerin görünümü düzenlendi. Galeride şerit oluşturan zemin rengi çizimlerden kaldırılarak sayfaya taşındı.
+- **Sonuç** — Üç ürün sayfası altı ekran genişliğinde kontrol edildi. Yatay taşma görülmedi.
