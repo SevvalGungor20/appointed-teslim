@@ -49,3 +49,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Öğrenci referans ekran görüntüsünü paylaşarak “bak interios kısmı var burda bu nedir” diye sordu. Karşılaştırmanın ardından “Evet, benzet” talimatını verdi.
 - **İşlem** — Altı yerleşim farkı belirlendi. Galeri ve seçeneklerin görünümü düzenlendi. Galeride şerit oluşturan zemin rengi çizimlerden kaldırılarak sayfaya taşındı.
 - **Sonuç** — Üç ürün sayfası altı ekran genişliğinde kontrol edildi. Yatay taşma görülmedi.
+
+## Adres tamamlanınca kendiliğinden açılan ödeme ekranı
+
+- **İstem** — Üç adımlı ödeme akışını tarayıcıda dene.
+- **İşlem** — Adres eksikken URL’de `?step=payment` kaldığı için son alan doldurulduğunda ekran kendiliğinden ilerliyordu. [Adım geçişi](app/composables/useCheckout.ts) düzeltilerek açılamayan adım URL’den temizlendi.
+- **Sonuç** — Birim testlerinin yakalamadığı hata tarayıcıda ortaya çıktı. Düzeltmeden sonra adresin tamamlanması tek başına ödeme ekranını açmadı.
