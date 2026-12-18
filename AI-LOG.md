@@ -55,3 +55,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Üç adımlı ödeme akışını tarayıcıda dene.
 - **İşlem** — Adres eksikken URL’de `?step=payment` kaldığı için son alan doldurulduğunda ekran kendiliğinden ilerliyordu. [Adım geçişi](app/composables/useCheckout.ts) düzeltilerek açılamayan adım URL’den temizlendi.
 - **Sonuç** — Birim testlerinin yakalamadığı hata tarayıcıda ortaya çıktı. Düzeltmeden sonra adresin tamamlanması tek başına ödeme ekranını açmadı.
+
+## Açık menüde görünmeyen çizgi
+
+- **İstem** — Üst menüyü referans görünümle karşılaştır.
+- **İşlem** — Ekran görüntüsünde açık menünün alt çizgisi görünmüyordu. Vue’nun `ref()` ile oluşturduğu nesne, özgün menü öğesiyle aynı referansı taşımıyordu. [Üst menüde](app/components/organisms/SiteHeader.vue) `shallowRef` kullanıldı.
+- **Sonuç** — Açık öğenin alt çizgisi görünür hâle geldi. Tip kontrolü bu görsel hatayı tespit etmemişti.
