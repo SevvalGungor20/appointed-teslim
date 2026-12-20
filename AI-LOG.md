@@ -61,3 +61,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Üst menüyü referans görünümle karşılaştır.
 - **İşlem** — Ekran görüntüsünde açık menünün alt çizgisi görünmüyordu. Vue’nun `ref()` ile oluşturduğu nesne, özgün menü öğesiyle aynı referansı taşımıyordu. [Üst menüde](app/components/organisms/SiteHeader.vue) `shallowRef` kullanıldı.
 - **Sonuç** — Açık öğenin alt çizgisi görünür hâle geldi. Tip kontrolü bu görsel hatayı tespit etmemişti.
+
+## Hızlı kaydırınca gizli kalan kartlar
+
+- **İstem** — “gerçek sayfadaki animasyonları da gerçekleştir”
+- **İşlem** — Ana sayfa başlıklarına ve kartlarına kaydırma sırasında belirme efekti eklendi. Hızlı kaydırmada bazı öğeler gizli kalınca [görünürlük gözlemcisinin](app/plugins/reveal.ts) izlediği alan yukarı doğru genişletildi.
+- **Sonuç** — Tekrarlanan hızlı kaydırma denemelerinde gizli kalan öğe görülmedi.
