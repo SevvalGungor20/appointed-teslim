@@ -67,3 +67,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — “gerçek sayfadaki animasyonları da gerçekleştir”
 - **İşlem** — Ana sayfa başlıklarına ve kartlarına kaydırma sırasında belirme efekti eklendi. Hızlı kaydırmada bazı öğeler gizli kalınca [görünürlük gözlemcisinin](app/plugins/reveal.ts) izlediği alan yukarı doğru genişletildi.
 - **Sonuç** — Tekrarlanan hızlı kaydırma denemelerinde gizli kalan öğe görülmedi.
+
+## Giriş sırasında favorileri korumak
+
+- **İstem** — Misafirin seçtiği favorilerin üye girişinde korunmasını kontrol et.
+- **İşlem** — Oturum bilgisi iki aşamada geldiğinde ikinci bildirim işlenmiş sayılıyor ve buluttaki liste okunmuyordu. Eşitleme mantığı düzeltildi.
+- **Sonuç** — [Hesap testleri](tests/account.test.ts) misafir listesinin hesaba aktarılmasını ve Firebase yüklenirken seçilen favorinin korunmasını kapsıyor.
