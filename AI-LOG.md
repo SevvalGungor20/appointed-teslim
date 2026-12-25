@@ -91,3 +91,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — “Nuxt 3'e geçir”
 - **İşlem** — Mevcut projede [Nuxt sürümü](package.json) 4.7.1’den 3.21.11’e geçirildi. Testler Vitest’e taşındı. Mevcut sayfa ve bileşen kodu korundu.
 - **Sonuç** — Derleme, tip kontrolleri ve o aşamadaki 58 birim ve API testi geçti.
+
+## Tanıtım kaydındaki yanlış tıklama
+
+- **İstem** — Tanıtım videosunu hazırla.
+- **İşlem** — İlk kayıtta imleç renk seçeneği yerine stok filtresine tıklıyordu. Bazı kod satırları kadraja sığmadı. Kadraj ve tıklama hedefi düzeltilerek akış yeniden kaydedildi.
+- **Sonuç** — Görüntü ve ses kanalının varlığı kontrol edildi. Seslendirmedeki telaffuzlar tek tek dinlenmedi.
