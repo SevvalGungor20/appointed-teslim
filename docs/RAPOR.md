@@ -22,8 +22,8 @@ ve üç adımlı demo ödeme, üyelik ve hesap sayfaları, içerik sayfaları, b
 
 Claude Code’dan özellikle Firebase bağlantıları, testler ve hata ayıklama için destek aldım. Örneğin
 ürün sayfasındaki farkları ekran görüntüsüyle gösterdim. Galeri ve renk seçeneklerinde ince ayar yaparken
-yardım aldım. Sepet sorununda ise asistan düzeltmeyi ve iki testi yazdı. Kurulum, API, bazı bileşenler
-ve tanıtım kaydında da desteği oldu. Codex ile teslim belgelerini düzenledim.
+yardım aldım. Sepet sorununda ise asistan düzeltmeyi ve iki testi yazdı. Kurulum, API ve bazı bileşenlerin
+geliştirilmesinde de destek aldım. Codex ile README’yi, raporu ve yapay zekâ kullanım günlüğünü düzenledim.
 [Çalışma günlüğü](../AI-LOG.md) bu örnekleri ve kontrolleri içerir.
 
 ## 4. Zorluklar ve yapay zekânın yetersiz kaldığı noktalar

@@ -2,7 +2,7 @@
 
 **Kapsam**
 
-İlk taslağı öğrenci kurdu, arayüzü Appointed’a uyarladı ve Vue kodunun büyük bölümünü yazdı. Aşağıdaki kayıtlar Claude Code’un geliştirme ve testlerde, Codex’in teslim hazırlığında üstlendiği işleri özetler.
+İlk taslağı öğrenci kurdu, arayüzü Appointed’a uyarladı ve Vue kodunun büyük bölümünü yazdı. Aşağıdaki kayıtlar Claude Code’un geliştirme ve testlerde, Codex’in proje belgelerini düzenlerken üstlendiği işleri özetler.
 
 **Kayıt yöntemi**
 
@@ -92,8 +92,14 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İşlem** — Mevcut projede [Nuxt sürümü](package.json) 4.7.1’den 3.21.11’e geçirildi. Testler Vitest’e taşındı. Mevcut sayfa ve bileşen kodu korundu.
 - **Sonuç** — Derleme, tip kontrolleri ve o aşamadaki 58 birim ve API testi geçti.
 
-## Tanıtım kaydındaki yanlış tıklama
+## Son denemede kaybolan sepet
 
-- **İstem** — Tanıtım videosunu hazırla.
-- **İşlem** — İlk kayıtta imleç renk seçeneği yerine stok filtresine tıklıyordu. Bazı kod satırları kadraja sığmadı. Kadraj ve tıklama hedefi düzeltilerek akış yeniden kaydedildi.
-- **Sonuç** — Görüntü ve ses kanalının varlığı kontrol edildi. Seslendirmedeki telaffuzlar tek tek dinlenmedi.
+- **İstem** — “bi tam çalıştır” · Öğrenci, tespit edilen sepet hatasının düzeltilmesini onayladı.
+- **İşlem** — Sayfa hazır olmadan eklenen ürün yenilemede kayboluyor, üye girişinde de buluttaki sepet yeni ürünün üzerine yazabiliyordu. Claude Code [eşitleme kodunu](app/services/cart-sync.ts) düzeltti ve [iki test](tests/cart-sync.test.ts) ekledi.
+- **Sonuç** — Düzeltme geri alındığında iki test de başarısız oldu. Düzeltilmiş sürümde toplam 60 birim ve API testi geçti.
+
+**Proje belgelerinin düzenlenmesi · Codex**
+
+- **İstem** — Öğrenci, kendi katkılarının ve yapay zekâ desteğinin ayrı anlatılmasını istedi.
+- **İşlem** — Codex [README](README.md) ve [rapordaki](docs/RAPOR.md) katkı açıklamalarını düzenledi. Kaynak günlüğünü inceleyerek Nuxt sürüm geçişini ilk kurulumdan ayırdı.
+- **Sonuç** — Günlükte yapay zekâ desteğine ilişkin 15 örnek, istem, işlem ve sonuç başlıklarıyla belgelendi.
