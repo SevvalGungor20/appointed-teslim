@@ -73,3 +73,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Misafirin seçtiği favorilerin üye girişinde korunmasını kontrol et.
 - **İşlem** — Oturum bilgisi iki aşamada geldiğinde ikinci bildirim işlenmiş sayılıyor ve buluttaki liste okunmuyordu. Eşitleme mantığı düzeltildi.
 - **Sonuç** — [Hesap testleri](tests/account.test.ts) misafir listesinin hesaba aktarılmasını ve Firebase yüklenirken seçilen favorinin korunmasını kapsıyor.
+
+## Defter önerilerinde eksik sonuç
+
+- **İstem** — Defter önerilerini farklı cevap birleşimleriyle sına.
+- **İşlem** — [Otomatik test](tests/content.test.ts) bütün cevap birleşimlerini taradı. Bir durumda üç yerine iki ürün önerildiği görüldü ve öneri mantığı düzeltildi.
+- **Sonuç** — Test her cevap birleşiminde üç öneri döndüğünü ve önerilen ürünlerin katalogda bulunduğunu denetliyor.
