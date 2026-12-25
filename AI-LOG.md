@@ -85,3 +85,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Sepet, adres ve yorum erişimlerini doğrula. Güncel Firestore kurallarını yayımla.
 - **İşlem** — [Emülatör testlerinde](tests/firebase.test.ts) başka bir üyenin özel verilere erişimi ve yorum sınırları kontrol edildi. Asistanın tarayıcısında yayımlama işlemi engellendiği için kuralları öğrenci kendi tarayıcısından yayımladı.
 - **Sonuç** — Dokuz Firebase testi geçti. Yayımdan sonra oturum açmadan yapılan kontrolde yorumlar okunabildi, özel verilere erişim reddedildi.
+
+## Ödevdeki Nuxt sürümüne geçiş
+
+- **İstem** — “Nuxt 3'e geçir”
+- **İşlem** — Mevcut projede [Nuxt sürümü](package.json) 4.7.1’den 3.21.11’e geçirildi. Testler Vitest’e taşındı. Mevcut sayfa ve bileşen kodu korundu.
+- **Sonuç** — Derleme, tip kontrolleri ve o aşamadaki 58 birim ve API testi geçti.
