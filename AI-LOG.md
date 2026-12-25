@@ -79,3 +79,9 @@ Codex bu günlüğü 22, 25 ve 26 Aralık 2026 tarihli çalışma notlarından d
 - **İstem** — Defter önerilerini farklı cevap birleşimleriyle sına.
 - **İşlem** — [Otomatik test](tests/content.test.ts) bütün cevap birleşimlerini taradı. Bir durumda üç yerine iki ürün önerildiği görüldü ve öneri mantığı düzeltildi.
 - **Sonuç** — Test her cevap birleşiminde üç öneri döndüğünü ve önerilen ürünlerin katalogda bulunduğunu denetliyor.
+
+## Firestore kurallarının denetlenmesi
+
+- **İstem** — Sepet, adres ve yorum erişimlerini doğrula. Güncel Firestore kurallarını yayımla.
+- **İşlem** — [Emülatör testlerinde](tests/firebase.test.ts) başka bir üyenin özel verilere erişimi ve yorum sınırları kontrol edildi. Asistanın tarayıcısında yayımlama işlemi engellendiği için kuralları öğrenci kendi tarayıcısından yayımladı.
+- **Sonuç** — Dokuz Firebase testi geçti. Yayımdan sonra oturum açmadan yapılan kontrolde yorumlar okunabildi, özel verilere erişim reddedildi.
